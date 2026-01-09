@@ -28,7 +28,7 @@
     "@trpc/server": "catalog:",
     "dotenv": "catalog:",
     "drizzle-orm": "^0.44.7",
-    "next": "catalog:",
+    "next": "15.5.8",
     "superjson": "^2.2.5",
     "zod": "catalog:"
   }
